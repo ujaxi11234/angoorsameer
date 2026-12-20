@@ -1,0 +1,6 @@
+{
+  "name": "Vintra",
+  "description": "Vineyard operations dashboard featuring a live aerial autumn map, harvest overview, work orders, messages, varietals, and barrel orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
